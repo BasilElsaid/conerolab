@@ -1,0 +1,75 @@
+<section class="bg-white py-14 pb-24 dark:bg-slate-950 md:py-20">
+  <div class="mx-auto max-w-6xl px-4">
+    <header class="max-w-3xl">
+      <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#0E4A57] dark:text-[#F2C230]">
+        {{ crumb }}
+      </span>
+      <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
+        {{ title }}
+      </h1>
+    </header>
+
+    <div class="mt-6 grid max-w-3xl gap-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+      @for (paragraph of paragraphs; track paragraph) {
+        <p>{{ paragraph }}</p>
+      }
+    </div>
+
+    <!-- Founder -->
+    <div
+      class="mt-8 inline-flex items-center gap-4 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 dark:border-slate-800 dark:bg-slate-900"
+    >
+      @if (founder.imageUrl) {
+        <img
+          [src]="founder.imageUrl"
+          [alt]="founder.name"
+          class="h-12 w-12 rounded-full object-cover"
+        />
+      } @else {
+        <div
+          class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#0E4A57] font-mono text-sm font-bold text-[#F2C230]"
+          aria-hidden="true"
+        >
+          {{ founder.initials }}
+        </div>
+      }
+      <div>
+        <b class="block text-sm font-bold text-slate-900 dark:text-white">{{ founder.name }}</b>
+        <span class="text-xs text-slate-600 dark:text-slate-400">{{ founder.role }}</span>
+      </div>
+    </div>
+
+    <!-- Valori -->
+    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      @for (value of values; track value.title) {
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <b class="block text-base font-bold text-[#0E4A57] dark:text-[#F2C230]">{{ value.title }}</b>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            {{ value.description }}
+          </p>
+        </div>
+      }
+    </div>
+
+    <p class="mt-8 text-xs text-slate-500 dark:text-slate-400">
+      {{ legalNote }}
+    </p>
+
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        routerLink="/contact"
+        class="inline-flex items-center justify-center rounded-lg bg-[#0E4A57] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#093640] dark:bg-[#F2C230] dark:text-slate-950 dark:hover:bg-[#e0b225]"
+      >
+        Prenota una call
+      </a>
+      <a
+        href="https://wa.me/393516905901"
+        target="_blank"
+        rel="noopener"
+        class="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
+      >
+        Scrivici su WhatsApp
+      </a>
+    </div>
+  </div>
+</section>

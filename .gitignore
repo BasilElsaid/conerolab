@@ -6,10 +6,20 @@
 /out-tsc
 /bazel-out
 
-# Node
+# Node & package managers
 /node_modules
-npm-debug.log
-yarn-error.log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.local
 
 # IDEs and editors
 .idea/
@@ -28,8 +38,8 @@ yarn-error.log
 !.vscode/extensions.json
 .history/*
 
-# Miscellaneous
-/.angular/cache
+# Angular & miscellaneous
+/.angular/
 .sass-cache/
 /connect.lock
 /coverage

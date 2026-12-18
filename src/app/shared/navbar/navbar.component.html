@@ -1,0 +1,151 @@
+<header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+    <a
+      routerLink="/"
+      class="flex items-center gap-2.5 text-slate-900 no-underline dark:text-white"
+      aria-label="Conero Lab, torna all'inizio"
+      (click)="closeMenu()"
+    >
+      <svg class="h-9 w-9 shrink-0" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="8" fill="#0E4A57" />
+        <path
+          d="M27.5 13.2A10 10 0 1 0 27.5 26.8"
+          fill="none"
+          stroke="#fff"
+          stroke-width="4.2"
+          stroke-linecap="round"
+        />
+        <circle cx="28.6" cy="20" r="3.2" fill="#F2C230" />
+      </svg>
+      <span class="text-lg font-semibold tracking-tight">
+        conero <b class="font-extrabold text-[#0E4A57] dark:text-[#F2C230]">lab</b>
+      </span>
+    </a>
+
+    <nav
+      id="navLinks"
+      aria-label="Principale"
+      class="items-start gap-4 text-sm font-medium text-slate-700 dark:text-slate-300 md:items-center md:gap-5"
+      [class.hidden]="!menuOpen()"
+      [class.flex]="menuOpen()"
+      [class.absolute]="menuOpen()"
+      [class.inset-x-0]="menuOpen()"
+      [class.top-full]="menuOpen()"
+      [class.flex-col]="menuOpen()"
+      [class.border-b]="menuOpen()"
+      [class.border-slate-200]="menuOpen()"
+      [class.dark:border-slate-800]="menuOpen()"
+      [class.bg-white]="menuOpen()"
+      [class.dark:bg-slate-950]="menuOpen()"
+      [class.p-4]="menuOpen()"
+      [class.shadow-md]="menuOpen()"
+      [class.md:static]="true"
+      [class.md:flex]="true"
+      [class.md:flex-row]="true"
+      [class.md:border-0]="true"
+      [class.md:bg-transparent]="true"
+      [class.md:dark:bg-transparent]="true"
+      [class.md:p-0]="true"
+      [class.md:shadow-none]="true"
+    >
+      <a
+        routerLink="/services"
+        routerLinkActive="text-[#0E4A57] dark:text-[#F2C230] font-semibold"
+        class="w-full py-1 transition hover:text-[#0E4A57] dark:hover:text-[#F2C230] md:w-auto md:py-0"
+        (click)="closeMenu()"
+      >
+        Servizi
+      </a>
+      <a
+        routerLink="/work"
+        routerLinkActive="text-[#0E4A57] dark:text-[#F2C230] font-semibold"
+        class="w-full py-1 transition hover:text-[#0E4A57] dark:hover:text-[#F2C230] md:w-auto md:py-0"
+        (click)="closeMenu()"
+      >
+        Lavori
+      </a>
+      <a
+        routerLink="/about"
+        routerLinkActive="text-[#0E4A57] dark:text-[#F2C230] font-semibold"
+        class="w-full py-1 transition hover:text-[#0E4A57] dark:hover:text-[#F2C230] md:w-auto md:py-0"
+        (click)="closeMenu()"
+      >
+        Chi siamo
+      </a>
+
+      <!-- Azioni solo dentro il menu burger su mobile -->
+      <div class="mt-2 flex w-full flex-col gap-2 border-t border-slate-200 pt-3 dark:border-slate-800 md:hidden">
+        <button
+          type="button"
+          (click)="theme.toggle()"
+          [attr.aria-pressed]="theme.isDark()"
+          [attr.aria-label]="theme.isDark() ? 'Attiva tema chiaro' : 'Attiva tema scuro'"
+          class="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+        >
+          @if (theme.isDark()) {
+            <svg class="h-4 w-4 text-[#F2C230]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span>Tema chiaro</span>
+          } @else {
+            <svg class="h-4 w-4 text-[#0E4A57]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <span>Tema scuro</span>
+          }
+        </button>
+
+        <a
+          routerLink="/contact"
+          (click)="closeMenu()"
+          class="inline-flex w-full items-center justify-center rounded-lg bg-[#0E4A57] px-3.5 py-2 text-sm font-semibold text-white transition hover:bg-[#093640] dark:bg-[#F2C230] dark:text-slate-950 dark:hover:bg-[#e0b225]"
+        >
+          Contattaci
+        </a>
+      </div>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <!-- Azioni solo su desktop -->
+      <button
+        type="button"
+        (click)="theme.toggle()"
+        [attr.aria-pressed]="theme.isDark()"
+        [attr.aria-label]="theme.isDark() ? 'Attiva tema chiaro' : 'Attiva tema scuro'"
+        class="hidden h-10 w-10 items-center justify-center rounded-lg border border-slate-300 bg-white text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 md:inline-flex"
+      >
+        @if (theme.isDark()) {
+          <svg class="h-[18px] w-[18px] text-[#F2C230]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        } @else {
+          <svg class="h-[18px] w-[18px] text-[#0E4A57]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        }
+      </button>
+
+      <a
+        routerLink="/contact"
+        class="hidden rounded-lg bg-[#0E4A57] px-3.5 py-2 text-sm font-semibold text-white transition hover:bg-[#093640] dark:bg-[#F2C230] dark:text-slate-950 dark:hover:bg-[#e0b225] md:inline-flex"
+      >
+        Contattaci
+      </a>
+
+      <button
+        type="button"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-300 text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800 md:hidden"
+        [attr.aria-expanded]="menuOpen()"
+        aria-controls="navLinks"
+        aria-label="Apri menu"
+        (click)="toggleMenu()"
+      >
+        <svg class="h-[18px] w-[18px]" viewBox="0 0 18 18" aria-hidden="true">
+          <path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
