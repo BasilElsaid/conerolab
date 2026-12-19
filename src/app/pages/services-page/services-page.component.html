@@ -1,19 +1,35 @@
 <section id="servizi" class="bg-white py-14 dark:bg-slate-950 md:py-20">
   <div class="mx-auto max-w-6xl px-4">
     <header class="max-w-2xl">
-      <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#0E4A57] dark:text-[#F2C230]">
+      <span
+        class="font-mono text-xs font-semibold uppercase tracking-wider text-[#0E4A57] dark:text-[#F2C230]"
+      >
         conerolab / services
       </span>
-      <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-        Tutti i 27 servizi
+      <h1
+        class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl"
+      >
+        @if (selectedCategory() === "all") {
+          Tutti i {{ services.length }} servizi
+        } @else {
+          {{ filteredServices().length }} servizi in questa area
+        }
       </h1>
-      <p class="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-400">
-        IVA esclusa. Elenco completo dei servizi singoli, raggruppato per area di lavoro.
+
+      <p
+        class="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-400"
+      >
+        IVA esclusa. Elenco completo dei servizi singoli, raggruppato per area
+        di lavoro.
       </p>
     </header>
 
     <!-- Filtri categoria -->
-    <div class="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Categorie servizi">
+    <div
+      class="mt-8 flex flex-wrap gap-2"
+      role="tablist"
+      aria-label="Categorie servizi"
+    >
       @for (cat of categories(); track cat.id) {
         <button
           type="button"
@@ -35,8 +51,12 @@
     <!-- Griglia servizi -->
     <div class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
       @for (service of filteredServices(); track service.id) {
-        <article class="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-          <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#0E4A57] dark:text-[#F2C230]">
+        <article
+          class="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+        >
+          <span
+            class="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#0E4A57] dark:text-[#F2C230]"
+          >
             {{ service.categoryLabel }}
           </span>
 
@@ -44,18 +64,26 @@
             {{ service.title }}
           </h2>
 
-          <p class="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+          <p
+            class="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+          >
             {{ service.description }}
           </p>
 
-          <ul class="mt-4 flex-1 space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
+          <ul
+            class="mt-4 flex-1 space-y-1.5 text-sm text-slate-700 dark:text-slate-300"
+          >
             @for (item of service.deliverables; track item) {
               <li>• {{ item }}</li>
             }
           </ul>
 
-          <div class="mt-5 flex items-baseline justify-between gap-3 border-t border-slate-200 pt-4 dark:border-slate-800">
-            <span class="font-mono text-2xl font-extrabold text-[#0E4A57] dark:text-[#F2C230]">
+          <div
+            class="mt-5 flex items-baseline justify-between gap-3 border-t border-slate-200 pt-4 dark:border-slate-800"
+          >
+            <span
+              class="font-mono text-2xl font-extrabold text-[#0E4A57] dark:text-[#F2C230]"
+            >
               €{{ service.price }}
             </span>
             <span class="text-xs text-slate-500 dark:text-slate-400">
