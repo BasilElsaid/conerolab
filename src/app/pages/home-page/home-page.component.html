@@ -1,115 +1,234 @@
-<!-- HERO -->
-<section id="hero" class="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
-  <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 md:grid-cols-2 md:py-20">
-    <div>
-      <p class="mb-3 inline-flex items-center rounded-full bg-[#0E4A57]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#0E4A57] dark:bg-[#F2C230]/15 dark:text-[#F2C230]">
-        Conero Lab, Ancona
-      </p>
-      <h1 class="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
-        Tecnologia per la tua attività, dal sito al server.
+<!-- HERO INTERATTIVA CON EFFETTI GRAFICI E ANIMAZIONI -->
+<section id="hero" class="relative overflow-hidden border-b border-slate-200 bg-slate-50 py-16 dark:border-slate-800 dark:bg-slate-950 sm:py-20 lg:py-28">
+  <!-- Griglia di sfondo futuristica e cerchi luminosi animati -->
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#0e4a5708_1px,transparent_1px),linear-gradient(to_bottom,#0e4a5708_1px,transparent_1px)] bg-[size:32px_32px] dark:bg-[linear-gradient(to_right,#f2c23005_1px,transparent_1px),linear-gradient(to_bottom,#f2c23005_1px,transparent_1px)]"></div>
+  <div class="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-[#0E4A57]/10 blur-3xl dark:bg-[#F2C230]/5 animate-pulse duration-10000"></div>
+  <div class="absolute -right-20 bottom-0 h-96 w-96 rounded-full bg-[#F2C230]/10 blur-3xl dark:bg-[#0E4A57]/10 animate-pulse duration-7000"></div>
+
+  <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-4 lg:grid-cols-12">
+    <!-- Testi e Pulsanti -->
+    <div class="lg:col-span-7">
+      <div class="inline-flex items-center gap-2 rounded-full border border-[#0E4A57]/20 bg-[#0E4A57]/5 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-[#0E4A57] dark:border-[#F2C230]/20 dark:bg-[#F2C230]/10 dark:text-[#F2C230]">
+        <span class="relative flex h-2 w-2">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#0E4A57] opacity-75 dark:bg-[#F2C230]"></span>
+          <span class="relative inline-flex h-2 w-2 rounded-full bg-[#0E4A57] dark:bg-[#F2C230]"></span>
+        </span>
+        Conero Lab · Ancona
+      </div>
+
+      <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-6xl">
+        Tecnologia in movimento per la tua attività.
       </h1>
-      <p class="mt-5 text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-        Costruiamo siti, ordini online, gestionali e assistenti AI. Ti forniamo computer, rete e stampanti per l'ufficio, consegnati a casa tua o in azienda.
+      
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+        Siti, ordini online, gestionali su misura e assistenti AI. Ti forniamo computer, rete e server per l'ufficio, configurati e consegnati in azienda.
       </p>
 
-      <div class="mt-7 flex flex-wrap gap-3">
+      <div class="mt-8 flex flex-wrap gap-4">
         <a
           routerLink="/services"
-          class="inline-flex items-center justify-center rounded-lg bg-[#0E4A57] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#093640] dark:bg-[#F2C230] dark:text-slate-950 dark:hover:bg-[#e0b225]"
+          class="group relative inline-flex items-center gap-2 overflow-hidden rounded-xl bg-[#0E4A57] px-6 py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-300 hover:bg-[#093640] hover:shadow-[#0E4A57]/20 hover:-translate-y-0.5 dark:bg-[#F2C230] dark:text-slate-950 dark:hover:bg-[#e0b225] dark:hover:shadow-[#F2C230]/20"
         >
-          Scopri cosa facciamo
+          <span>Scopri cosa facciamo</span>
+          <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
         </a>
         <a
           href="https://wa.me/393516905901"
           target="_blank"
           rel="noopener"
-          class="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
+          class="group inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 shadow-sm transition-all duration-300 hover:border-slate-400 hover:bg-slate-50 hover:-translate-y-0.5 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-600 dark:hover:bg-slate-800"
         >
+          <span class="text-emerald-500 group-hover:scale-110 transition-transform">●</span>
           Scrivici su WhatsApp
         </a>
       </div>
 
-      <ul class="mt-8 grid gap-3 border-t border-slate-200 pt-6 text-sm text-slate-600 dark:border-slate-800 dark:text-slate-400 sm:grid-cols-3">
-        <li><b class="block text-base font-bold text-slate-900 dark:text-white">4</b> progetti online in Italia, Libano e Stati Uniti</li>
-        <li><b class="block text-base font-bold text-slate-900 dark:text-white">7 giorni</b> per vedere la demo del tuo sito</li>
-        <li><b class="block text-base font-bold text-slate-900 dark:text-white">3–10 giorni</b> per ricevere i prodotti</li>
-      </ul>
+      <!-- Statistiche con micro-animazioni -->
+      <div class="mt-12 grid grid-cols-3 gap-4 border-t border-slate-200 pt-8 dark:border-slate-800">
+        <div class="group">
+          <span class="block text-2xl font-black text-[#0E4A57] dark:text-[#F2C230] sm:text-3xl transition-transform duration-300 group-hover:scale-105 origin-left">4</span>
+          <span class="mt-1 block text-xs font-medium text-slate-500 dark:text-slate-400">progetti online (IT, LB, USA)</span>
+        </div>
+        <div class="group">
+          <span class="block text-2xl font-black text-[#0E4A57] dark:text-[#F2C230] sm:text-3xl transition-transform duration-300 group-hover:scale-105 origin-left">7 Giorni</span>
+          <span class="mt-1 block text-xs font-medium text-slate-500 dark:text-slate-400">per vedere la demo del sito</span>
+        </div>
+        <div class="group">
+          <span class="block text-2xl font-black text-[#0E4A57] dark:text-[#F2C230] sm:text-3xl transition-transform duration-300 group-hover:scale-105 origin-left">3–10 GG</span>
+          <span class="mt-1 block text-xs font-medium text-slate-500 dark:text-slate-400">consegna hardware ufficio</span>
+        </div>
+      </div>
     </div>
 
-    <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-      <img
-        src="https://images.unsplash.com/photo-1781246435700-afec19012b45?auto=format&fit=crop&w=1400&q=75"
-        alt="Postazione di lavoro con computer portatile"
-        fetchpriority="high"
-        class="h-72 w-full object-cover sm:h-96 md:h-[440px]"
-      />
-    </figure>
+    <!-- Playground Grafico / Composizione 3D Animata -->
+    <div class="relative flex items-center justify-center lg:col-span-5 py-6">
+      <div class="relative w-full max-w-[420px] aspect-square">
+        <!-- Orbite e anelli di sfondo -->
+        <div class="absolute inset-0 rounded-full border border-dashed border-[#0E4A57]/15 dark:border-[#F2C230]/10 animate-[spin_40s_linear_infinite]"></div>
+        <div class="absolute inset-8 rounded-full border border-dashed border-[#0E4A57]/10 dark:border-[#F2C230]/5 animate-[spin_25s_linear_infinite_reverse]"></div>
+        
+        <!-- Badge Fluttuante 1: Web -->
+        <div class="absolute -top-4 left-6 z-10 flex items-center gap-2 rounded-xl border border-[#0E4A57]/10 bg-white/90 p-3 shadow-md backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/90 animate-[bounce_5s_ease-in-out_infinite]">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0E4A57]/10 text-[#0E4A57] dark:bg-[#F2C230]/20 dark:text-[#F2C230]">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+          <div>
+            <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Web</p>
+            <p class="text-xs font-extrabold text-slate-800 dark:text-slate-200">Siti &amp; Gestionali</p>
+          </div>
+        </div>
+
+        <!-- Badge Fluttuante 2: Assistenti AI -->
+        <div class="absolute bottom-6 -left-6 z-10 flex items-center gap-2 rounded-xl border border-[#0E4A57]/10 bg-white/90 p-3 shadow-md backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/90 animate-[bounce_6s_ease-in-out_infinite_1s]">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-100 text-[#0E4A57] dark:bg-teal-950/40 dark:text-teal-400">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 8V4H8"></path>
+              <rect width="16" height="12" x="4" y="8" rx="2"></rect>
+              <path d="M2 14h2"></path>
+              <path d="M20 14h2"></path>
+              <path d="M15 13v2"></path>
+              <path d="M9 13v2"></path>
+            </svg>
+          </div>
+          <div>
+            <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Assistenti AI</p>
+            <p class="text-xs font-extrabold text-slate-800 dark:text-slate-200">Chatbot &amp; Automazioni</p>
+          </div>
+        </div>
+
+        <!-- Badge Fluttuante 3: Supporto IT -->
+        <div class="absolute top-1/2 -right-4 z-10 flex items-center gap-2 rounded-xl border border-[#0E4A57]/10 bg-white/90 p-3 shadow-md backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/90 animate-[bounce_4s_ease-in-out_infinite_2s]">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-100 text-amber-600 dark:bg-amber-950/40 dark:text-[#F2C230]">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+          </div>
+          <div>
+            <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Supporto IT</p>
+            <p class="text-xs font-extrabold text-slate-800 dark:text-slate-200">Reti, PC &amp; Assistenza</p>
+          </div>
+        </div>
+
+
+        <!-- Card Centrale: Simulazione App/Web in tempo reale -->
+        <div class="absolute inset-10 flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl dark:border-slate-800 dark:bg-slate-900 transition-transform duration-500 hover:rotate-1 hover:scale-105">
+          <div class="flex items-center justify-between border-b border-slate-100 bg-slate-50/50 px-4 py-2.5 dark:border-slate-800 dark:bg-slate-950/50">
+            <div class="flex gap-1.5">
+              <span class="h-2.5 w-2.5 rounded-full bg-red-400"></span>
+              <span class="h-2.5 w-2.5 rounded-full bg-yellow-400"></span>
+              <span class="h-2.5 w-2.5 rounded-full bg-green-400"></span>
+            </div>
+            <span class="text-[10px] font-mono text-slate-400">conerolab.it/</span>
+          </div>
+          <div class="flex-1 p-4 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="h-3 w-1/3 rounded bg-slate-200 dark:bg-slate-800"></div>
+              <div class="h-6 w-3/4 rounded bg-[#0E4A57]/10 dark:bg-[#F2C230]/20"></div>
+              <div class="h-2 w-full rounded bg-slate-100 dark:bg-slate-800"></div>
+              <div class="h-2 w-5/6 rounded bg-slate-100 dark:bg-slate-800"></div>
+            </div>
+            
+            <!-- Simulazione grafico in movimento -->
+            <div class="mt-4 border-t border-slate-100 pt-3 dark:border-slate-800">
+              <div class="flex items-end justify-between gap-1 h-14">
+                <div class="w-full bg-slate-200 dark:bg-slate-800 rounded-t h-1/3 animate-pulse"></div>
+                <div class="w-full bg-[#0E4A57]/30 dark:bg-[#F2C230]/30 rounded-t h-1/2"></div>
+                <div class="w-full bg-[#0E4A57]/60 dark:bg-[#F2C230]/50 rounded-t h-2/3"></div>
+                <div class="w-full bg-[#0E4A57] dark:bg-[#F2C230] rounded-t h-5/6"></div>
+                <div class="w-full bg-emerald-500 rounded-t h-full"></div>
+              </div>
+              <div class="mt-2 flex justify-between text-[9px] font-mono text-slate-400">
+                <span>Lun</span><span>Mer</span><span>Ven</span><span>Oggi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- DUE AREE -->
-<section id="servizi-prodotti" class="bg-white py-14 dark:bg-slate-950 md:py-20">
+<!-- DUE AREE CON CARDS DINAMICHE INTERATTIVE -->
+<section id="servizi-prodotti" class="relative bg-white py-14 dark:bg-slate-950 md:py-20">
   <div class="mx-auto grid max-w-6xl gap-6 px-4 md:grid-cols-2">
+    <!-- Card 1: Servizi Digitali (Hover Expand & Lift) -->
     <a
       routerLink="/services"
-      class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:border-[#0E4A57]/40 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-[#F2C230]/50"
+      class="group relative flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-1 transition-all duration-300 hover:-translate-y-2 hover:border-[#0E4A57] hover:shadow-xl dark:border-slate-800 dark:bg-slate-900 dark:hover:border-[#F2C230] dark:hover:shadow-[#F2C230]/5"
     >
-      <div class="h-52 overflow-hidden bg-slate-100 dark:bg-slate-800">
+      <div class="relative h-52 overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-800">
         <img
           src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=75"
           alt="Servizi digitali"
           loading="lazy"
-          class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+          class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
         />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+          <span class="text-xs font-bold text-white uppercase tracking-wider">Entra nel catalogo →</span>
+        </div>
       </div>
-      <div class="flex flex-1 flex-col p-6">
-        <small class="text-xs font-semibold uppercase tracking-wider text-[#0E4A57] dark:text-[#F2C230]">
-          Servizi digitali
-        </small>
-        <h2 class="mt-1 text-2xl font-bold text-slate-900 dark:text-white">Siti, gestionali e AI</h2>
+      <div class="flex flex-1 flex-col p-5">
+        <div class="flex items-center justify-between">
+          <small class="text-xs font-bold uppercase tracking-wider text-[#0E4A57] dark:text-[#F2C230]">
+            Servizi digitali
+          </small>
+          <span class="rounded bg-[#0E4A57]/10 px-2 py-0.5 text-[10px] font-bold text-[#0E4A57] dark:bg-[#F2C230]/20 dark:text-[#F2C230]">
+            Online in 7gg
+          </span>
+        </div>
+        <h2 class="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">Siti, gestionali e AI</h2>
         <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           Siti vetrina, ordini e prenotazioni online, gestionali su misura, chatbot e automazioni. Fino a €750.
         </p>
-        <span class="mt-5 inline-flex items-center text-sm font-semibold text-[#0E4A57] group-hover:underline dark:text-[#F2C230]">
-          Vedi servizi e prezzi →
+        <span class="mt-5 inline-flex items-center gap-1 text-sm font-bold text-[#0E4A57] dark:text-[#F2C230]">
+          Vedi servizi e prezzi
+          <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
         </span>
       </div>
     </a>
 
+    <!-- Card 2: Prodotti (Stato In Arrivo con Overlay Interattivo) -->
     <div
       aria-disabled="true"
-      class="group relative flex flex-col overflow-hidden rounded-2xl border border-dashed border-slate-300 bg-slate-50/80 opacity-95 dark:border-slate-700 dark:bg-slate-900/60"
+      class="group relative flex flex-col overflow-hidden rounded-2xl border border-dashed border-slate-300 bg-slate-50/80 transition-all duration-300 hover:border-[#0E4A57]/30 dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-[#F2C230]/30"
     >
-      <div class="relative h-52 overflow-hidden bg-slate-100 dark:bg-slate-800">
+      <div class="relative h-52 overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-800">
         <img
           src="https://images.unsplash.com/photo-1764588037085-a78240016f8b?auto=format&fit=crop&w=1200&q=75"
           alt="Prodotti per l'ufficio"
           loading="lazy"
-          class="h-full w-full object-cover opacity-80 grayscale-[25%]"
+          class="h-full w-full object-cover opacity-80 grayscale-[20%]"
         />
-        <span class="absolute right-3 top-3 rounded-full bg-slate-900/85 px-3 py-1 text-xs font-semibold text-[#F2C230] backdrop-blur-sm">
+        <span class="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-slate-900/90 px-3 py-1 text-xs font-bold text-[#F2C230] backdrop-blur-sm">
+          <span class="relative flex h-1.5 w-1.5">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#F2C230] opacity-75"></span>
+            <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#F2C230]"></span>
+          </span>
           In arrivo
         </span>
       </div>
-      <div class="flex flex-1 flex-col p-6">
-        <small class="text-xs font-semibold uppercase tracking-wider text-[#0E4A57] dark:text-[#F2C230]">
+      <div class="flex flex-1 flex-col p-5">
+        <small class="text-xs font-bold uppercase tracking-wider text-slate-500">
           Prodotti per l'ufficio
         </small>
-        <h2 class="mt-1 text-2xl font-bold text-slate-900 dark:text-white">Computer, rete e stampanti</h2>
+        <h2 class="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">Computer, rete e stampanti</h2>
         <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           Portatili, mini PC, NAS, router, access point, stampanti e gruppi di continuità. Catalogo e acquisti in arrivo.
         </p>
-        <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
-          <span
-            class="inline-flex cursor-not-allowed items-center rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm font-semibold text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400"
-          >
-            Negozio in arrivo
+        <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4 dark:border-slate-800">
+          <span class="rounded bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+            Catalogo in arrivo
           </span>
           <a
             routerLink="/contact"
-            class="text-sm font-semibold text-[#0E4A57] hover:underline dark:text-[#F2C230]"
+            class="inline-flex items-center gap-1 text-sm font-bold text-[#0E4A57] hover:underline dark:text-[#F2C230]"
           >
-            Chiedi disponibilità →
+            Chiedi disponibilità 
+            <span class="transition-transform group-hover:translate-x-0.5">→</span>
           </a>
         </div>
       </div>
@@ -117,79 +236,123 @@
   </div>
 </section>
 
-<!-- PROCESSO -->
-<section id="processo" class="bg-[#0E4A57] py-14 text-white dark:bg-[#093640] md:py-20">
-  <div class="mx-auto max-w-6xl px-4">
+<!-- PROCESSO A PASSI ANIMATI (NUMERATI CON HOVER E AVANZAMENTO) -->
+<section id="processo" class="relative overflow-hidden bg-[#0E4A57] py-16 text-white dark:bg-[#093640] md:py-20">
+  <div class="absolute -right-16 -top-16 h-64 w-64 rounded-full bg-white/5 blur-2xl"></div>
+  <div class="absolute -left-16 bottom-0 h-64 w-64 rounded-full bg-[#F2C230]/5 blur-2xl"></div>
+
+  <div class="relative mx-auto max-w-6xl px-4">
     <div class="max-w-2xl">
-      <h2 class="text-3xl font-bold tracking-tight">Vedi il risultato prima di decidere</h2>
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+        Vedi il risultato prima di decidere.
+      </h2>
       <p class="mt-3 text-base text-white/80">
-        Demo funzionante in <b class="text-white">massimo 7 giorni</b>. La provi, la sistemiamo insieme e pubblichiamo solo quando ci dici «ok».
+        Demo funzionante in <b class="text-[#F2C230]">massimo 7 giorni</b>. La provi, la correggiamo insieme e pubblichiamo solo quando ci dici «ok».
       </p>
     </div>
 
-    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-      <div class="rounded-xl bg-white/10 p-5 dark:bg-white/5">
-        <h3 class="font-bold">1. Call gratuita</h3>
-        <p class="mt-2 text-sm text-white/80">30 minuti per capire il problema e cosa ti serve davvero.</p>
+    <!-- Timeline interattiva -->
+    <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      <div class="group relative rounded-xl bg-white/5 p-6 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-1">
+        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 font-bold text-white group-hover:bg-[#F2C230] group-hover:text-slate-950 transition-colors">1</div>
+        <h3 class="mt-4 font-bold text-lg">Call gratuita</h3>
+        <p class="mt-2 text-xs text-white/70 leading-relaxed">30 minuti per capire il problema e cosa ti serve davvero.</p>
       </div>
-      <div class="rounded-xl bg-white/10 p-5 dark:bg-white/5">
-        <h3 class="font-bold">2. Demo in 7 giorni</h3>
-        <p class="mt-2 text-sm text-white/80">Al massimo entro una settimana hai una demo funzionante.</p>
+
+      <div class="group relative rounded-xl bg-white/5 p-6 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-1">
+        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 font-bold text-white group-hover:bg-[#F2C230] group-hover:text-slate-950 transition-colors">2</div>
+        <h3 class="mt-4 font-bold text-lg">Demo in 7gg</h3>
+        <p class="mt-2 text-xs text-white/70 leading-relaxed">Al massimo entro una settimana hai una demo funzionante.</p>
       </div>
-      <div class="rounded-xl bg-white/10 p-5 dark:bg-white/5">
-        <h3 class="font-bold">3. Te la presentiamo</h3>
-        <p class="mt-2 text-sm text-white/80">La provi tu, dal telefono o dal computer.</p>
+
+      <div class="group relative rounded-xl bg-white/5 p-6 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-1">
+        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 font-bold text-white group-hover:bg-[#F2C230] group-hover:text-slate-950 transition-colors">3</div>
+        <h3 class="mt-4 font-bold text-lg">Te la presentiamo</h3>
+        <p class="mt-2 text-xs text-white/70 leading-relaxed">La provi tu direttamente, da telefono o computer.</p>
       </div>
-      <div class="rounded-xl bg-white/10 p-5 dark:bg-white/5">
-        <h3 class="font-bold">4. La sistemiamo</h3>
-        <p class="mt-2 text-sm text-white/80">La correggiamo finché è come la vuoi.</p>
+
+      <div class="group relative rounded-xl bg-white/5 p-6 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-1">
+        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 font-bold text-white group-hover:bg-[#F2C230] group-hover:text-slate-950 transition-colors">4</div>
+        <h3 class="mt-4 font-bold text-lg">La sistemiamo</h3>
+        <p class="mt-2 text-xs text-white/70 leading-relaxed">La correggiamo finché è esattamente come la vuoi.</p>
       </div>
-      <div class="rounded-xl bg-white/10 p-5 dark:bg-white/5">
-        <h3 class="font-bold">5. Pubblichiamo</h3>
-        <p class="mt-2 text-sm text-white/80">Solo se accetti. Poi restiamo con te per assistenza.</p>
+
+      <div class="group relative rounded-xl bg-white/5 p-6 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-1">
+        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 font-bold text-white group-hover:bg-[#F2C230] group-hover:text-slate-950 transition-colors">5</div>
+        <h3 class="mt-4 font-bold text-lg">Pubblichiamo</h3>
+        <p class="mt-2 text-xs text-white/70 leading-relaxed">Solo dopo il tuo ok. Poi restiamo con te per l'assistenza.</p>
       </div>
     </div>
 
-    <div class="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-white/10 p-6 dark:bg-white/5">
+    <!-- Garanzia in evidenza con badge fluttuante -->
+    <div class="mt-8 flex flex-wrap items-center justify-between gap-6 rounded-2xl border border-white/10 bg-white/10 p-6 backdrop-blur-sm transition-all duration-300 hover:border-white/20">
       <div class="flex items-center gap-4">
-        <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#F2C230] text-xl font-extrabold text-slate-900">
+        <span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#F2C230] text-2xl font-black text-slate-900 shadow-lg shadow-[#F2C230]/20 animate-pulse">
           7
         </span>
         <div>
-          <b class="block text-base">Garanzia «Demo in 7 giorni»</b>
-          <p class="text-sm text-white/80">Paghi metà all'avvio e il saldo solo quando approvi la demo e il progetto va online.</p>
+          <b class="block text-lg font-bold">Garanzia «Demo in 7 giorni»</b>
+          <p class="text-sm text-white/80">Paghi metà all'inizio e il saldo solo quando approvi la demo e il progetto va online.</p>
         </div>
       </div>
       <a
         routerLink="/contact"
-        class="rounded-lg bg-[#F2C230] px-5 py-2.5 text-sm font-bold text-slate-900 transition hover:bg-[#e0b225]"
+        class="group inline-flex items-center gap-2 rounded-xl bg-[#F2C230] px-6 py-3.5 text-sm font-extrabold text-slate-900 shadow-md transition-all duration-300 hover:bg-[#e0b225] hover:shadow-lg hover:-translate-y-0.5"
       >
-        Prenota la call gratuita
+        <span>Prenota la call gratuita</span>
+        <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
       </a>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
+<!-- FAQ CON MICRO-INTERAZIONI -->
 <section id="faq" class="border-t border-slate-200 bg-slate-50 py-14 dark:border-slate-800 dark:bg-slate-900/60 md:py-20">
   <div class="mx-auto max-w-4xl px-4">
-    <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Domande frequenti</h2>
+    <div class="text-center md:text-left">
+      <h2 class="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">Domande frequenti</h2>
+      <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Tutto quello che c'è da sapere sul nostro metodo di lavoro.</p>
+    </div>
+
     <div class="mt-8 space-y-3">
-      <details class="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-        <summary class="cursor-pointer font-semibold text-slate-900 dark:text-white">Non capisco niente di tecnologia. È un problema?</summary>
-        <p class="mt-3 text-sm text-slate-600 dark:text-slate-400">No. Ci racconti come lavori, con parole tue. A tradurre il problema in tecnologia pensiamo noi, e ti spieghiamo tutto in modo semplice.</p>
+      <details class="group rounded-xl border border-slate-200 bg-white p-5 transition-all duration-200 hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700">
+        <summary class="flex cursor-pointer items-center justify-between font-bold text-slate-900 dark:text-white list-none">
+          <span>Non capisco niente di tecnologia. È un problema?</span>
+          <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200">↓</span>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+          No, assolutamente. Ci racconti come lavori e di cosa hai bisogno con parole tue. A tradurre il problema in tecnologia pensiamo noi, spiegandoti tutto in modo semplice, trasparente e senza termini incomprensibili.
+        </p>
       </details>
-      <details class="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-        <summary class="cursor-pointer font-semibold text-slate-900 dark:text-white">Quanto costa la prima analisi?</summary>
-        <p class="mt-3 text-sm text-slate-600 dark:text-slate-400">Niente. La prima call o il primo incontro sono gratuiti e senza impegno. Alla fine ricevi un'idea concreta di soluzione e una stima di costo.</p>
+
+      <details class="group rounded-xl border border-slate-200 bg-white p-5 transition-all duration-200 hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700">
+        <summary class="flex cursor-pointer items-center justify-between font-bold text-slate-900 dark:text-white list-none">
+          <span>Quanto costa la prima analisi?</span>
+          <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200">↓</span>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+          Zero. La prima call o il primo incontro sono gratuiti e non ti impegnano a nulla. Alla fine ricevi un'idea concreta di soluzione, i tempi di realizzazione e una stima trasparente dei costi.
+        </p>
       </details>
-      <details class="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-        <summary class="cursor-pointer font-semibold text-slate-900 dark:text-white">Quanto tempo serve per un progetto?</summary>
-        <p class="mt-3 text-sm text-slate-600 dark:text-slate-400">Entro <b class="text-slate-900 dark:text-white">massimo 7 giorni</b> ti presentiamo una demo funzionante. La provi, ci dici cosa cambiare e la sistemiamo. Pubblichiamo solo quando approvi.</p>
+
+      <details class="group rounded-xl border border-slate-200 bg-white p-5 transition-all duration-200 hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700">
+        <summary class="flex cursor-pointer items-center justify-between font-bold text-slate-900 dark:text-white list-none">
+          <span>Quanto tempo serve per un progetto?</span>
+          <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200">↓</span>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+          Entro <b class="text-[#0E4A57] dark:text-[#F2C230]">massimo 7 giorni</b> ti presentiamo una demo funzionante. La provi direttamente, ci dici cosa cambiare e la perfezioniamo insieme. Mettiamo online il sito solo quando ci dai l'approvazione finale.
+        </p>
       </details>
-      <details class="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-        <summary class="cursor-pointer font-semibold text-slate-900 dark:text-white">Lavorate solo ad Ancona?</summary>
-        <p class="mt-3 text-sm text-slate-600 dark:text-slate-400">Siamo ad Ancona e incontriamo volentieri i clienti delle Marche di persona. Lavoriamo con aziende di tutta Italia da remoto.</p>
+
+      <details class="group rounded-xl border border-slate-200 bg-white p-5 transition-all duration-200 hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700">
+        <summary class="flex cursor-pointer items-center justify-between font-bold text-slate-900 dark:text-white list-none">
+          <span>Lavorate solo ad Ancona?</span>
+          <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200">↓</span>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+          Siamo ad Ancona e incontriamo volentieri le attività delle Marche di persona per pianificare o consegnare hardware. Lavoriamo però con clienti in tutta Italia e all'estero interamente da remoto.
+        </p>
       </details>
     </div>
   </div>
